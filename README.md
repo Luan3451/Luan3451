@@ -1,7 +1,7 @@
 <div align="center">
 
 # ⚡ Luan Santana Barros
-### Information Security Analyst | Blue Team | IAM & Cloud Security
+### Information Security Analyst | Perimeter Security | Vulnerability Management | IAM & Cloud
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=Cybersecurity+Analyst+%7C+SOC+Blue+Team;Threat+Hunting+%26+Log+Investigation;Identity+%26+Access+Management+(IAM);Cloud+Security+%7C+Sentinel+%26+Entra+ID;Arch+Linux+Daily+Driver+%F0%9F%90%A7" alt="Luan's Dynamic Title" />
@@ -29,7 +29,7 @@ I am an **Information Security graduate** working as an **Information Security A
 
 I bring a strong IT operations and infrastructure background into **Defensive Security (Blue Team / SOC)** and **Threat Hunting**. My daily routine involves simulating real-world adversary attack paths, investigating telemetry across cloud and endpoint environments, developing detection rules (KQL / Sigma), and publishing security write-ups.
 
-- 💼 **Currently:** Information Security Analyst, applying IT operations and IAM experience to real-world security work.
+- 💼 **Currently:** Information Security Analyst, day-to-day work in **Perimeter Security** and **Vulnerability Management**, backed by an IT operations and IAM background.
 - 🎯 **Interests:** Cloud Security, IAM and SecOps / Blue Team.
 - 🧪 **Always learning:** Active on **TryHackMe**; earned Microsoft Applied Skills (Azure Key Vault, RBAC, Log Analytics, Azure Monitor, Defender for Cloud) and the Google Cloud *Implement Cloud Security Fundamentals* skill badge.
 - 🔭 **Current Focus:** SIEM Detection Engineering (Microsoft Sentinel & Splunk), Endpoint Telemetry (Microsoft Defender XDR & Wazuh), Network Forensics.
