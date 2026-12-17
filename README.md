@@ -128,8 +128,6 @@ learning: TryHackMe · Microsoft Learn
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Luan3451&theme=tokyonight&hide_border=true&border_radius=10&background=0f172a&ring=22D3EE&fire=0EA5E9&currStreakLabel=22D3EE" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Luan3451&bg_color=0f172a&color=22d3ee&line=0ea5e9&point=ffffff&area=true&hide_border=true&radius=10" width="95%" alt="Activity Graph" />
 </div>
 
 ---
