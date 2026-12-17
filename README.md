@@ -132,7 +132,7 @@ learning:  TryHackMe · MS Learn
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Luan3451&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=0ea5e9&text_color=cbd5e1&border_radius=10" height="170" alt="GitHub Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Luan3451&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=0ea5e9&text_color=cbd5e1&border_radius=10" height="170" alt="GitHub Stats"/>
   <img src="https://streak-stats.demolab.com/?user=Luan3451&theme=tokyonight&hide_border=true&border_radius=10&background=0f172a&ring=22D3EE&fire=0EA5E9&currStreakLabel=22D3EE" height="170" alt="GitHub Streak"/>
 </div>
 
