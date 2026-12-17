@@ -1,5 +1,5 @@
 <!-- ============ HEADER ============ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:22d3ee&height=230&section=header&text=Luan%20Santana%20Barros&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cybersecurity%20Analyst%20%E2%80%A2%20Bras%C3%ADlia%2C%20Brazil&descAlignY=58&descSize=18" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:22d3ee&height=230&section=header&text=Luan%20Santana%20Barros&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cybersecurity%20Analyst&descAlignY=58&descSize=18" width="100%" alt="Header" />
 
 <div align="center">
 
@@ -23,7 +23,7 @@
 <tr>
 <td width="58%" valign="top">
 
-I'm a **Cybersecurity Analyst** from **Brasília, Brazil** 🇧🇷, graduated in **Information Security**.
+I'm a **Cybersecurity Analyst** graduated in **Information Security**.
 
 Day to day, I work on **Perimeter Security** and **Vulnerability Management**: protecting the edges of the network and making sure weaknesses are found, prioritized and fixed before anyone else finds them.
 
@@ -39,7 +39,6 @@ luan@sec:~$ cat profile.yml
 ```
 ```yaml
 role:      Cybersecurity Analyst
-location:  Brasília, BR
 degree:    Information Security
 focus:
   - Perimeter Security
