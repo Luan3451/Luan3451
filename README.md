@@ -1,116 +1,141 @@
-<div align="center">
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:22d3ee&height=220&section=header&text=Luan%20Santana%20Barros&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cybersecurity%20Analyst&descAlignY=58&descSize=20" width="100%" alt="Header" />
 
-# ⚡ Luan Santana Barros
-### Information Security Analyst | Perimeter Security | Vulnerability Management | IAM & Cloud
+<div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=Cybersecurity+Analyst+%7C+SOC+Blue+Team;Threat+Hunting+%26+Log+Investigation;Identity+%26+Access+Management+(IAM);Cloud+Security+%7C+Sentinel+%26+Entra+ID;Arch+Linux+Daily+Driver+%F0%9F%90%A7" alt="Luan's Dynamic Title" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=560&lines=Cybersecurity+Analyst+%F0%9F%9B%A1%EF%B8%8F;Perimeter+Security;Vulnerability+Management;IAM+%26+Cloud+Security;Brasilia%2C+Brazil+%F0%9F%87%A7%F0%9F%87%B7" alt="Typing SVG" />
 </a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/luan-s-ba9445265" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:luansbflu@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/OS-Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch Linux" />
-</p>
+<br/>
+
+<a href="https://www.linkedin.com/in/luan-s-ba9445265"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:luansbflu@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/></a>
+<a href="https://tryhackme.com"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
+<img src="https://komarev.com/ghpvc/?username=Luan3451&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-### 🛡️ About Me
+## 🛡️ About Me
 
-> *"Defending the digital frontier, one log at a time."*
+<table>
+<tr>
+<td width="60%" valign="top">
 
-I am an **Information Security graduate** working as an **Information Security Analyst**, based in **Brasília, Brazil**, with hands-on experience in **Identity & Access Management (Active Directory, Microsoft Entra ID, CyberArk PAM)**. 
+I'm a **Cybersecurity Analyst** based in **Brasília, Brazil**, graduated in **Information Security**.
 
-I bring a strong IT operations and infrastructure background into **Defensive Security (Blue Team / SOC)** and **Threat Hunting**. My daily routine involves simulating real-world adversary attack paths, investigating telemetry across cloud and endpoint environments, developing detection rules (KQL / Sigma), and publishing security write-ups.
+My day-to-day work focuses on **Perimeter Security** and **Vulnerability Management**: protecting the edges of the network and making sure weaknesses are found, prioritized and fixed before someone else finds them.
 
-- 💼 **Currently:** Information Security Analyst, day-to-day work in **Perimeter Security** and **Vulnerability Management**, backed by an IT operations and IAM background.
-- 🎯 **Interests:** Cloud Security, IAM and SecOps / Blue Team.
-- 🧪 **Always learning:** Active on **TryHackMe**; earned Microsoft Applied Skills (Azure Key Vault, RBAC, Log Analytics, Azure Monitor, Defender for Cloud) and the Google Cloud *Implement Cloud Security Fundamentals* skill badge.
-- 🔭 **Current Focus:** SIEM Detection Engineering (Microsoft Sentinel & Splunk), Endpoint Telemetry (Microsoft Defender XDR & Wazuh), Network Forensics.
+Before security, I built a solid foundation in **IT operations** and **Identity & Access Management**, which still shapes how I look at risk today.
 
----
+</td>
+<td width="40%" valign="top">
 
-### 📜 Verified Certifications & Credentials
+```yaml
+name:     Luan Santana Barros
+role:     Cybersecurity Analyst
+location: Brasília, BR 🇧🇷
+degree:   Information Security
+focus:
+  - Perimeter Security
+  - Vulnerability Management
+  - IAM & Cloud Security
+learning: TryHackMe · Microsoft Learn
+```
 
-| Credential | Issuer | Type | Status |
-| :--- | :---: | :---: | :---: |
-| **CompTIA Security+** | CompTIA | Core Security | ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square&logo=comptia&logoColor=white) |
-| **SC-300: Identity and Access Administrator Associate** | Microsoft | Cloud IAM | ![Microsoft SC-300](https://img.shields.io/badge/Microsoft-SC--300_Associate-0078D4?style=flat-square&logo=microsoft&logoColor=white) |
-| **SC-900: Security, Compliance, & Identity Fundamentals** | Microsoft | Cloud & Security | ![Microsoft SC-900](https://img.shields.io/badge/Microsoft-SC--900_Fundamentals-0078D4?style=flat-square&logo=microsoft&logoColor=white) |
-| **AZ-900: Microsoft Azure Fundamentals** | Microsoft | Cloud Architecture | ![Microsoft AZ-900](https://img.shields.io/badge/Microsoft-AZ--900_Fundamentals-0078D4?style=flat-square&logo=microsoft&logoColor=white) |
-| **Applied Skills Credential** | Microsoft | Applied Specialization | ![Microsoft Applied Skills](https://img.shields.io/badge/Microsoft-Applied_Skills-00a4ef?style=flat-square&logo=microsoft&logoColor=white) |
-
----
-
-### 🛠️ Technical Arsenal & Security Stack
-
-<details open>
-<summary><b>🔍 Security Operations (SOC), SIEM & XDR</b></summary>
-<br>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Sentinel"/>
-  <img src="https://img.shields.io/badge/Microsoft_Defender_XDR-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Defender XDR"/>
-  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk"/>
-  <img src="https://img.shields.io/badge/Wazuh_EDR-00599C?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="Wazuh"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
-  <img src="https://img.shields.io/badge/Zeek_IDS-7057ff?style=for-the-badge&logo=target&logoColor=white" alt="Zeek"/>
-</p>
-</details>
-
-<details open>
-<summary><b>🔐 Identity & Access Management (IAM / PAM)</b></summary>
-<br>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Entra ID"/>
-  <img src="https://img.shields.io/badge/Active_Directory-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Active Directory"/>
-  <img src="https://img.shields.io/badge/CyberArk_PAM-003366?style=for-the-badge&logo=lock&logoColor=white" alt="CyberArk"/>
-  <img src="https://img.shields.io/badge/Privilege_Escalation_Analysis-FF6F00?style=for-the-badge&logo=keycdn&logoColor=white" alt="Privilege Escalation"/>
-</p>
-</details>
-
-<details open>
-<summary><b>💻 Query Languages, Scripting & Operating Systems</b></summary>
-<br>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/KQL_(Kusto_Query_Language)-0078D4?style=for-the-badge&logo=databricks&logoColor=white" alt="KQL"/>
-  <img src="https://img.shields.io/badge/Python_(Security_Automation)-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Bash_Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
-  <img src="https://img.shields.io/badge/Arch_Linux_(Daily_Driver)-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
-</p>
-</details>
+</td>
+</tr>
+</table>
 
 ---
 
-### 🔬 Featured Security Labs & Write-ups
+## 🎯 What I Work With
 
-* 🕵️ **[CTF Write-up: Rick's Secrets](https://github.com/Luan3451/CTF-Ricks-Secrets)**  
-  *Detailed post-exploitation report covering attack vector discovery, privilege escalation artifacts, log traces, and defense-in-depth mitigations.*
-* 🎣 **[Spear Phishing Analysis & Defense](https://github.com/Luan3451/Spear-Phishing)**  
-  *Analysis of targeted email spear phishing techniques, SPF/DKIM/DMARC headers, attachment behavior, and user awareness countermeasures.*
-* 🧪 **[Ransomware & Keylogger Simulations](https://github.com/Luan3451/Simula-o-Ransomware-Defesa)**  
-  *Controlled behavioral testing of malicious payloads in isolated sandboxes to analyze execution chains and engineer SIEM detection alerts.*
+<table>
+<tr>
+<td align="center" width="25%">
+<h3>🧱</h3>
+<b>Perimeter Security</b><br/>
+<sub>Protecting network edges, access policies and exposed services</sub>
+</td>
+<td align="center" width="25%">
+<h3>🔎</h3>
+<b>Vulnerability Management</b><br/>
+<sub>Identifying, prioritizing and tracking remediation of weaknesses</sub>
+</td>
+<td align="center" width="25%">
+<h3>🔐</h3>
+<b>Identity & Access</b><br/>
+<sub>Least privilege, access control and identity governance</sub>
+</td>
+<td align="center" width="25%">
+<h3>☁️</h3>
+<b>Cloud Security</b><br/>
+<sub>Securing and monitoring workloads in Azure and Google Cloud</sub>
+</td>
+</tr>
+</table>
 
 ---
 
-### 📈 GitHub Activity & Streak
+## 📜 Certifications
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Luan3451&theme=tokyonight&hide_border=true&border_radius=8" alt="Luan's GitHub Streak" />
+
+<img src="https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white" alt="Security+"/>
+<img src="https://img.shields.io/badge/Microsoft-SC--300-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="SC-300"/>
+<img src="https://img.shields.io/badge/Microsoft-SC--900-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="SC-900"/>
+<img src="https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="AZ-900"/>
+<br/>
+<img src="https://img.shields.io/badge/Microsoft-Applied_Skills-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" alt="Applied Skills"/>
+<img src="https://img.shields.io/badge/Google_Cloud-Cloud_Security_Fundamentals-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Skill Badge"/>
+<img src="https://img.shields.io/badge/CCSA-Certified_Cybersecurity_Analyst-0f172a?style=for-the-badge&logoColor=white" alt="CCSA"/>
+
+</div>
+
+---
+
+## 🔬 Featured Labs & Write-ups
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🕵️ [Rick's Secrets](https://github.com/Luan3451/CTF-Ricks-Secrets)
+<sub>CTF write-up covering discovery, privilege escalation, artifacts and defensive mitigations.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+### 🎣 [Spear Phishing](https://github.com/Luan3451/Spear-Phishing)
+<sub>Targeted phishing analysis: SPF/DKIM/DMARC headers, attachment behavior and awareness countermeasures.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+### 🧪 [Ransomware Lab](https://github.com/Luan3451/Simula-o-Ransomware-Defesa)
+<sub>Controlled ransomware & keylogger simulation in an isolated sandbox, focused on defense.</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Luan3451&theme=tokyonight&hide_border=true&border_radius=10&background=0f172a&ring=22D3EE&fire=0EA5E9&currStreakLabel=22D3EE" alt="GitHub Streak" />
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Luan3451&bg_color=0f172a&color=22d3ee&line=0ea5e9&point=ffffff&area=true&hide_border=true&radius=10" width="95%" alt="Activity Graph" />
 </div>
 
 ---
 
 <div align="center">
-  <sub>Designed & Maintained by <a href="https://github.com/Luan3451"><b>Luan Santana Barros</b></a> • <i>Defending infrastructures, hunting threats, and continually leveling up.</i></sub>
+  <i>"Defending the digital frontier, one vulnerability at a time."</i>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0ea5e9,100:0f172a&height=120&section=footer" width="100%" alt="Footer" />
